@@ -20,7 +20,15 @@ so the wallet only needs USDC, no ETH.
 ## Proof of a real paid call
 
 <!-- PROOF:START -->
-_Paid-call proof is added here after the first live settlement._
+One real paid call was made from this exact code on 12 Dec 2026:
+
+- **Settlement tx:** [`0xe29b57fad54f267fdcfe2a8997dea7ca8d44ae6faae093af36481b051fd26d7b`](https://basescan.org/tx/0xe29b57fad54f267fdcfe2a8997dea7ca8d44ae6faae093af36481b051fd26d7b)
+- **Transfer:** 10,000 raw units ($0.01) of Base USDC
+  (`0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`) from payer
+  `0x723C179BF1359e484ACf6E624837673cBa37F247` to Blockchain IQ's payTo
+  `0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e`, block 69,499,178.
+- **Response:** live brief dated `2026-12-12T15:43:30Z` — 4 coins with
+  24h/7d/30d moves, 2 events in the next 48h, flag "BTC moved +5.2% in 24h".
 <!-- PROOF:END -->
 
 ## What the brief returns
